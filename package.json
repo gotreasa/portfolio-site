@@ -46,7 +46,7 @@
     "@microsoft/eslint-formatter-sarif": "^3.1.0",
     "autoprefixer": "^10.7.0",
     "bootstrap": "^5.3.9",
-    "commitlint": "^21.2.4",
+    "commitlint": "^21.3.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-import": "^2.32.0",
