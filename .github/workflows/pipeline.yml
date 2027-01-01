@@ -79,7 +79,7 @@ jobs:
       - name: Checkout the code
         uses: actions/checkout@main
       - name: Check for broken links
-        uses: umbrelladocs/action-linkspector@v1.5.5
+        uses: umbrelladocs/action-linkspector@v1.6.1
         with:
           fail_level: error
           filter_mode: nofilter
